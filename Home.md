@@ -50,7 +50,7 @@ ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@www.dongtaiwang4.com:22222#sg
 
   ![367c2ea40aaf5a96b0ae76a229051635.png|300](https://i.mji.rip/2023/08/06/367c2ea40aaf5a96b0ae76a229051635.png)
 
-- 这是一个新加坡节点。选中它按Enter，颜色高亮代表是当前连结的目标服务器。
+- 这是一个德国节点。选中它按Enter，颜色高亮代表是当前连结的目标服务器。
 
   按下 Ctrl+R 测试延迟，有数字代表可以正常连结
 
