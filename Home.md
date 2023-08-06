@@ -43,7 +43,7 @@
 #### 4. 导入服务器节点
 复制下面这段URL，回到 `v2rayN` ，Ctrl+v 粘贴
 ```
-vless://c0441111-3444-4b6e-8f46-9221824aabd1@3.0.37.165:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.ahcharmhoball.com&fp=chrome&pbk=4ud8p1o9Mk_YjpYuXn1tyybwT_G2OZTwLkJGcekreig&type=tcp&headerType=none#AWS-lightsail_reality_vision
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInd3dy5kb25ndGFpd2FuZy5jb20iLA0KICAiYWRkIjogImRvbmd0YWl3YW5nMi5jb20iLA0KICAicG9ydCI6ICI0NDMiLA0KICAiaWQiOiAiMjVhOWYzYjktMWU2ZC00MGJkLTk2OGItZTA4MThjMWIxOTZmIiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICIyLmZyZWVrMS54eXoiLA0KICAicGF0aCI6ICIvZG9uZ3RhaXdhbmcuY29tIiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiINCn0=
 ```
    
 - 也可以在 `服务器` 选单，点 `从剪贴板导入批量URL`.
