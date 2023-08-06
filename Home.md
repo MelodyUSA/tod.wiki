@@ -58,7 +58,7 @@ ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@www.dongtaiwang4.com:22222#sg
 
 - 窗口下方会打印日志，留意这里显示的几项信息。
   
-  ![e6804c86d3f58eecfdf4d8638475d284.png](https://i.mji.rip/2023/08/06/e6804c86d3f58eecfdf4d8638475d284.png)
+  ![e6804c86d3f58eecfdf4d8638475d284.png](https://i.mji.rip/2023/08/06/8304ac308dcd0f5148e2b1f652cfc954.md.png)
 
 - v2rayN 运行后会监听本地 host 的两个端口。这个 `10808` 就是我的 v2ray 监听的 socks 端口号
 
