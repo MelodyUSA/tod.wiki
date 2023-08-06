@@ -43,7 +43,7 @@
 #### 4. 导入服务器节点
 复制下面这段URL，回到 `v2rayN` ，Ctrl+v 粘贴
 ```
-ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29tQHd3dy5kb25ndGFpd2FuZzQuY29tOjIyMjIy#www.dongtaiwang.com+%e6%b4%9b%e6%9d%89%e7%9f%b6
+ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@www.dongtaiwang4.com:22222#sg
 ```
    
 - 也可以在 `服务器` 选单，点 `从剪贴板导入批量URL`.
